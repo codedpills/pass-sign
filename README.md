@@ -62,6 +62,10 @@ Reuse before inventing · Open by default (no single-operator dependency — sig
 
 ## Contributing
 
-PassSign is developed as a W3C Community Group. To contribute: join the [Passkey Document Signing Community Group](https://www.w3.org/community/passkey-signing/) (free, no fee, individual or organizational participation) and sign the CLA at join time. The most valuable contributions right now are review of Document 6's threat model and open issues (§9/§13), prior-art pointers we missed, and legal-framework review for additional jurisdictions — via GitHub issues/PRs on this repo or the group's public mailing list.
+PassSign is developed as a W3C Community Group. To contribute: join the [Passkey Document Signing Community Group](https://www.w3.org/community/passkey-signing/) (free, no fee, individual or organizational participation) and sign the CLA at join time. Then pick an item:
+
+- **Open decisions (comments by 2027-02-13 to 2027-02-27):** [issues labelled `decision-needed`](https://github.com/codedpills/pass-sign/labels/decision-needed). Each one is a single question with options.
+- **New to specs?** Start with [`good first issue`](https://github.com/codedpills/pass-sign/labels/good%20first%20issue): the test-vector scope vote (#8) or the threat-model review (#9).
+- Prior-art pointers and legal-framework review for other jurisdictions are also welcome, via issues, PRs, or the group's public mailing list.
 
 *Legal and regulatory statements in this repository are design research, not legal advice.*
