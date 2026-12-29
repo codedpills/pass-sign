@@ -1,0 +1,13 @@
+{
+  "case": "b-02",
+  "section": "7.3",
+  "step": 3,
+  "result": "fail",
+  "reason": "The challenge was computed from a different manifest.",
+  "rp_id": "example.org",
+  "intermediate": {
+    "manifest_sha256": "1f66c62eebb56d68ecd2928f474f6d616385ca7a335e4b09a4ac5abd5f822451",
+    "challenge_b64url": "H2bGLuu1bWjs0pKPR09tYWOFynozXksJpKxavV-CJFE",
+    "client_data_sha256": "53cd7d8df4652d319e42afbc6500b2794edb07843e98a3aa94b1e8656ff6d41c"
+  }
+}
